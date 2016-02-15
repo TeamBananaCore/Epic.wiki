@@ -21,8 +21,8 @@ toaddrs  = ['yourownadress@gmail.com']
 msg = "MAC:\n" + str(mac) + "\nIP: \n" + str(localIP)
 
 msg = "\r\n".join([
-  "From: sanderACRPI@gmail.com",
-  "To: hanakmumakil23@gmail.com",
+  "From: something@gmail.com",
+  "To: yourownadress@gmail.com",
   "Subject: MAC and IP",
   "",
   msg
