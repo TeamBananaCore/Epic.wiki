@@ -10,7 +10,6 @@ How to set up the touch-screen ([Model used](http://www.amazon.com/Waveshare-Ras
 ``
   dtparam=spi=on
 ``  
-
 ``
   dtoverlay=waveshare35a:swapxy=1  
 ``  
