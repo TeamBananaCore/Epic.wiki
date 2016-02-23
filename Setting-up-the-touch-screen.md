@@ -29,7 +29,7 @@ And change "fb0" to "fb1".
   sudo nano /etc/rc.local   
 ``  
 and add the following sequence:
-``    
-export DISPLAY=:0   
-xinput set-prop 6 "Evdev Axis Inversion" 1, 0   
+``      
+export DISPLAY=:0     
+xinput set-prop 6 "Evdev Axis Inversion" 1, 0     
 ``   
