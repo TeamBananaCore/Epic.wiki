@@ -30,6 +30,8 @@ And change "fb0" to "fb1".
 7. Temporary fix that should work(Im unable to set up this to run on startup, so has to be manually done each time):  
 ``
 echo $DISPLAY  
+
 export DISPLAY=:0  
+
 xinput set-prop 6 "Evdev Axis Inversion" 1, 0     
 ``   
