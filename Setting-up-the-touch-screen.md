@@ -28,7 +28,8 @@ And change "fb0" to "fb1".
 6. If you reboot the touch-screen should now work properly, unfortunately the x-axis is inverted.
 
 7. Temporary fix that should work(Im unable to set up this to run on startup, so has to be manually done each time):  
-``
+``    
+
     echo $DISPLAY     
 
     export DISPLAY=:0      
