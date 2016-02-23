@@ -28,7 +28,7 @@ And change "fb0" to "fb1".
 ``  
   sudo nano /etc/rc.local   
 ``  
-and add the following sequence:
+and add the following sequence:  
 ``      
 export DISPLAY=:0   
 ``  
