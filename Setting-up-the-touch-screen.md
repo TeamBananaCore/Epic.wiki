@@ -8,8 +8,9 @@ How to set up the touch-screen ([Model used](http://www.amazon.com/Waveshare-Ras
 
 3. Next specify that it will be used, by nanoing into your ``/boot/config.txt`` adding the lines    
 ``
-  dtparam=spi=on    
-
+  dtparam=spi=on
+``
+``
   dtoverlay=waveshare35a:swapxy=1  
 ``  
 To the bottom of it.
